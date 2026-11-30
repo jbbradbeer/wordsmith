@@ -196,6 +196,11 @@ export const SYNONYM_VOLUMES: Record<string, number> = {
   obey: 5400, pity: 5400, crowded: 5400, distant: 5400, faithful: 5400,
   gracious: 5400, greedy: 5400, apply: 4400, arrive: 4400, basic: 4400,
   comment: 4400, live: 4400, reply: 4400, decent: 4400, supply: 4400,
+  survive: 4400, glorious: 4400, hilarious: 4400, employ: 3600, angelic: 3600,
+  bewildered: 3600, exotic: 3600, frequent: 3600, hasty: 3600, luxurious: 3600,
+  noisy: 3600, ordinary: 3600, signal: 2900, dizzy: 2900, dreary: 2900,
+  filthy: 2900, feed: 2400, hurry: 2400, athletic: 2400, bashful: 2400,
+  bouncy: 2400, clumsy: 2400, colossal: 2400, creepy: 2400, dismal: 2400,
 };
 
 /** Seed words ordered by descending "synonyms for" volume (unknowns last). */

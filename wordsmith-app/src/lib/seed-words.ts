@@ -175,6 +175,11 @@ export const SEED_WORDS = [
   "gloomy", "obedient", "obey", "pity", "crowded", "distant", "faithful", "gracious",
   "greedy", "apply", "arrive", "basic", "comment", "live", "reply", "decent",
   "supply",
+  // Weekly SEO loop 2026-11-30 (25 words from backlog)
+  "survive", "glorious", "hilarious", "employ", "angelic", "bewildered", "exotic", "frequent",
+  "hasty", "luxurious", "noisy", "ordinary", "signal", "dizzy", "dreary", "filthy",
+  "feed", "hurry", "athletic", "bashful", "bouncy", "clumsy", "colossal", "creepy",
+  "dismal",
 ] as const;
 
 const SEED_SET = new Set<string>(SEED_WORDS);
